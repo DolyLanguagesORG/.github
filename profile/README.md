@@ -19,6 +19,7 @@ Proyecto académico del equipo de Desarrollo Web (septiembre–diciembre 2026).
 | [`dolynation-atl-back`](https://github.com/DolyLanguagesORG/dolynation-atl-back) | API REST | NestJS 11 · Drizzle · PostgreSQL |
 | [`dolynation-tonatiuh-front`](https://github.com/DolyLanguagesORG/dolynation-tonatiuh-front) | Frontend web | Next.js 16 · TypeScript |
 | [`dolynation-tlalli-infra`](https://github.com/DolyLanguagesORG/dolynation-tlalli-infra) | Infraestructura, Docker Compose y esquema SQL | Docker · PostgreSQL |
+| [`dolynation-tetl-landing`](https://github.com/DolyLanguagesORG/dolynation-tetl-landing) | Landing pública | Astro · Tailwind CSS |
 | [`dolynation-ehecatl-docs`](https://github.com/DolyLanguagesORG/dolynation-ehecatl-docs) | **Documentación, convenciones y anteproyecto** | Markdown |
 | [`doly-languages`](https://github.com/DolyLanguagesORG/doly-languages) | Monorepo original — **archivado, sin uso**. La documentación vigente está en `dolynation-ehecatl-docs` | — |
 
@@ -56,7 +57,7 @@ Todo el material del proyecto vive en
 ## Equipo
 
 Los roles y responsabilidades son los del §11.2 del
-[anteproyyecto](https://github.com/DolyLanguagesORG/dolynation-ehecatl-docs/blob/develop/anteproyecto/anteproyecto-dolynation.md).
+[anteproyecto](https://github.com/DolyLanguagesORG/dolynation-ehecatl-docs/blob/develop/anteproyecto/anteproyecto-dolynation.md).
 
 | Cuenta | Persona | Rol | De qué se encarga | Repos donde es code owner |
 | --- | --- | --- | --- | --- |
